@@ -1,0 +1,13 @@
+I will analyze log files on a Linux device and log files on a Microsoft device
+
+I'm using the following lab devices:
+
+Windows Server 2022 - Domain Controller.
+Windows Server 2022 - Domain Member Server
+Alma Linux 9.1 - Stand-alone Linux Workstation
+Kali Purple 2023.1 - Stand-alone Linux Workstation
+
+                 Task 1 - Analyze Log Files on a Linux device.
+In this task, the generated log files of a Linux device will be analyzed.
+
+On the Alma Linux 9.1, I opened the terminal window and entered the following command: " sudo less /var/log/audit/audit.log"
